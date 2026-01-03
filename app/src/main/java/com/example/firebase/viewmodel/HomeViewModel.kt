@@ -20,11 +20,9 @@ class HomeViewModel(private val repositorySiswa: RepositorySiswa): ViewModel() {
     var statusUiSiswa: StatusUiSiswa by mutableStateOf(StatusUiSiswa.Loading)
         private set
 
-    init{
-        loadSiswa()
-    }
+    init { loadSiswa() }
 
-    fun loadSiswa(){
+    fun loadSiswa() {
         viewModelScope.launch {
             statusUiSiswa = StatusUiSiswa.Loading
             statusUiSiswa = try {

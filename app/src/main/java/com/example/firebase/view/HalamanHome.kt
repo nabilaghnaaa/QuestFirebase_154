@@ -59,8 +59,7 @@ fun HomeScreen(
         HomeStatus(
             statusUiSiswa = viewModel.statusUiSiswa,
             retryAction = { viewModel.loadSiswa() },
-            modifier = Modifier.padding(innerPadding)
-                .fillMaxSize()
+            modifier = Modifier.padding(innerPadding).fillMaxSize()
         )
     }
 }
