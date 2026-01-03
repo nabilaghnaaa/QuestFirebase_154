@@ -9,3 +9,11 @@ class DefaultAppContainer : ContainerApp {
         FirebaseRepositorySiswa()
     }
 }
+
+class AplikasiDataSiswa : Application() {
+    lateinit var containerApp: ContainerApp
+    override fun onCreate(){
+        super.onCreate()
+        this.containerApp = DefaultAppContainer()
+    }
+}
