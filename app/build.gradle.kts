@@ -7,14 +7,13 @@ plugins {
 
 android {
     namespace = "com.example.firebase"
-    compileSdk {
-        version = release(36)
-    }
+    // Ganti 'version release(36)' dengan angka langsung
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.example.firebase"
         minSdk = 24
-        targetSdk = 36
+        targetSdk = 35 // Sesuaikan dengan compileSdk yang stabil
         versionCode = 1
         versionName = "1.0"
 

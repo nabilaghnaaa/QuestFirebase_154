@@ -6,16 +6,16 @@ interface ContainerApp {
     val repositorySiswa: RepositorySiswa
 }
 
-class DefaultAppContainer : ContainerApp {
+class DefaultContainerApp : ContainerApp {
     override val repositorySiswa: RepositorySiswa by lazy {
         FirebaseRepositorySiswa()
     }
 }
 
 class AplikasiDataSiswa : Application() {
-    lateinit var containerApp: ContainerApp
-    override fun onCreate(){
+    lateinit var container: ContainerApp
+    override fun onCreate() {
         super.onCreate()
-        this.containerApp = DefaultAppContainer()
+        this.container = DefaultContainerApp()
     }
 }
